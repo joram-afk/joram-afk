@@ -12,7 +12,6 @@
 
 ## 👨‍💻 About Me
 
-- 🛒 Planning **Skilly**, an online shopping marketplace where sellers post their own listings
 - I'm not lazy, I reached my limit 
 - 🏅 Anthropic certification badge holder
 
